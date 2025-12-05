@@ -1,0 +1,37 @@
+<div class="main-content">
+    <div class="section-content section-content">
+        <div class="container-fluid">
+            <div class="d-flex justify-content-center">
+                <div class="card" style="width: 30rem;">
+                    <div *ngFor="let product of products" class="p-1 m-1 text-center">
+                        <div>
+                            <img src="{{product.imageUrl}}" width="200px" class="text-center" />
+                        </div>
+                        <h2 class="text-primary">{{product.name}}</h2>
+                        <h2 class="text-danger">Price: {{product.unitPrice | currency:"INR"}}</h2>
+                        <h3 class="text-dark"><u>Specifications: </u></h3>
+                        <p>{{product.description}}</p>
+                        <a class="primary-btn " (click)="addToCart(product)">Add to cart</a>&nbsp;
+                        <a class="primary-btn" routerLink="/products">Back</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+<!-- 
+<div class="product-box text-center m-1">
+    <a routerLink="/masterdisplay/{{product.id}}">
+        <img src="{{product.imageUrl}}" class="img-responsive mt-3" alt="ASHOK_IT">
+        <h2 class="text-dark"><b>{{product.name}}</b></h2>
+    </a>
+    <p>{{product.title}}</p>
+    <div class="price">{{product.unitPrice | currency:"INR"}}</div>
+    <a class="primary-btn m-1" (click)="addToCart(product)">Add to cart</a>
+</div> -->

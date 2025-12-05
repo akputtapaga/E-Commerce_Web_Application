@@ -1,0 +1,10 @@
+INDEX VERSION 1.4+C:\JavaFullStack\Backend\JRTP\E-Commerce Project\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+2653715806.index
+3657030120.index
+2596571015.index
+2872045188.index
+1797697151.index
+1858257042.index
+1049228961.index
+2465386864.index
+24554736.index

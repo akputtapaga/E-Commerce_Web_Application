@@ -1,0 +1,21 @@
+<div class="main-content">
+    <div class="section-content section-content-p30 ">
+        <div class="row">
+            <div *ngFor="let product of products" class="card border border-secondary col-md-3">
+                <div class="product-box text-center  m-1">
+                    <a routerLink="/masterdisplay/{{product.id}}" class="text-decoration-none">
+                        <img src="{{product.imageUrl}}" class="img-responsive mt-3" alt="ASHOK_IT">
+                        <h2 class="text-dark"><b>{{product.name}}</b></h2>
+                    </a>
+                    <p>Brand: {{product.title}}</p>
+                    <div class="text-danger"><b>{{product.unitPrice | currency:"INR"}}</b></div>
+                    <br>
+                    <a class="primary-btn m-1 text-decoration-none" (click)="addToCart(product)">Add to cart</a>
+                </div>
+            </div>
+        </div>
+        <div *ngIf="products.length==0">
+            <h2 class=" mt-5 text-danger text-center">No products available...</h2>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,36 @@
+<div class="page-wrapper">
+    <aside class="menu-sidebar d-none d-lg-block">
+        <div class="logo">
+            <a href="#">
+                <img src="AK-Mart-logo.jpg" alt="AshokIT" class="img-responsive">
+            </a>
+        </div>
+       <app-product-category-menu></app-product-category-menu>
+    </aside>
+    <!-- END MENU SIDEBAR-->
+    <div class="page-container">
+        <!-- HEADER DESKTOP-->
+        <header class="header-desktop">
+            <div class="section-content section-content-p30">
+                <div class="container-fluid">
+                    <div class="header-wrap">
+                        <app-search></app-search>
+                        <app-cart-status></app-cart-status>
+                    </div>
+                    <div class="account-wrap"></div>
+                </div>
+            </div>
+        </header>
+        <!-- END HEADER DESKTOP-->
+         
+        <!-- MAIN CONTENT-->
+       <router-outlet></router-outlet>
+    </div>
+    <footer class="mt-auto bg-dark py-3">
+        <ul class="list-inline text-center">
+            <li class="list-inline-item"><a href="#" class="text-danger">About Us</a></li>
+            <li class="list-inline-item"><a href="#" class="text-danger">Contact Us</a></li>
+            <li class="list-inline-item"><a href="#" class="text-danger">Help</a></li>
+        </ul>
+    </footer>
+</div>

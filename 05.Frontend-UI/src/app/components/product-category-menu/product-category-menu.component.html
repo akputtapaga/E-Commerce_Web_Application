@@ -1,0 +1,11 @@
+<div class="menu-sidebar-content js-scrollbar1">
+    <nav class="navbar-sidebar">
+        <ul class="list-unstyled navlist-list">
+            <li *ngFor="let category of productCategories">
+                <a routerLink="category/{{category.id}}" routerLinkActive="active-link">
+                    {{category.categoryName}}
+                </a>
+            </li>
+        </ul>
+    </nav>
+</div>
